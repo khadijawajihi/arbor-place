@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arbor Place – A family-friendly garden restaurant in Nairobi serving Asian cuisine and classics. Reserve a table or order online via Glovo." />
+  <meta name="keywords" content="Arbor Place, Nairobi restaurant, Asian food Nairobi, garden restaurant, brunch Nairobi, laksa, pad thai, family restaurant" />
+  <meta property="og:title" content="Arbor Place | Garden Restaurant Nairobi" />
+  <meta property="og:description" content="Where Southeast Asia meets comforting classics. Dine in our lush garden setting in Nairobi." />
+  <meta property="og:type" content="restaurant" />
+  <title>Arbor Place | Garden Restaurant Nairobi</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Arbor Place Home">
+        <img src="logo.jpg" alt="The Arbor Logo" class="logo-img" />
+        <span class="logo-text">Arbor Place</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#faq" class="nav-link">FAQs</a></li>
+        <li><a href="#reservations" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <!-- IMAGE: hero.jpg — Garden path daytime shot as full background -->
+  <section class="hero" id="home" aria-label="Hero section">
+    <div class="hero-bg" style="background-image: url('hero.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Nairobi's Hidden Garden Gem</p>
+      <h1 class="hero-title reveal">Where Every Meal<br /><em>Feels Like a Journey</em></h1>
+      <p class="hero-subtitle reveal">Southeast Asian flavours meet comforting classics,<br />nestled in a lush garden setting.</p>
+      <div class="hero-ctas reveal">
+        <a href="#reservations" class="btn btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn btn-ghost">Explore the Menu</a>
+      </div>
+      <div class="hero-badge reveal">
+        <span class="badge-stars">★★★★☆</span>
+        <span class="badge-text">4.3 · 1,297 Google Reviews</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== HIGHLIGHTS BAR ===================== -->
+  <section class="highlights-bar" aria-label="Key highlights">
+    <div class="highlights-container">
+      <div class="highlight-item reveal">
+        <span class="highlight-icon">🌿</span>
+        <span>Garden Dining</span>
+      </div>
+      <div class="highlight-divider" aria-hidden="true"></div>
+      <div class="highlight-item reveal">
+        <span class="highlight-icon">🍜</span>
+        <span>Asian Specialities</span>
+      </div>
+      <div class="highlight-divider" aria-hidden="true"></div>
+      <div class="highlight-item reveal">
+        <span class="highlight-icon">👨‍👩‍👧</span>
+        <span>Family Friendly</span>
+      </div>
+      <div class="highlight-divider" aria-hidden="true"></div>
+      <div class="highlight-item reveal">
+        <span class="highlight-icon">🍹</span>
+        <span>Craft Cocktails</span>
+      </div>
+      <div class="highlight-divider" aria-hidden="true"></div>
+      <div class="highlight-item reveal">
+        <span class="highlight-icon">☀️</span>
+        <span>Brunch · Lunch · Dinner</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <!-- IMAGE: about-night.jpg — Magical nighttime garden with string lights as background -->
+    <div class="about-bg" style="background-image: url('about-night.jpg');"></div>
+    <div class="about-overlay"></div>
+    <div class="about-container">
+      <div class="about-text reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 id="about-heading" class="section-title">A Garden Restaurant<br /><em>Like No Other</em></h2>
+        <p class="about-body">Tucked away on Manyani East Road, Arbor Place is Nairobi's most beloved hidden gem. Whether you're craving a hearty brunch, a leisurely lunch with friends, or an intimate dinner with that special someone — we cater to every occasion.</p>
+        <p class="about-body">The vibrant flavours of Southeast Asia — from fragrant Laksa noodles to Nasi Lemak and Pad Thai — meet the comforting familiarity of classics done right. All served within a lush, garden setting that transports you far from the city buzz.</p>
+        <p class="about-body">Families come for the incredible kids' play area. Couples come for the romance of candlelit evenings under trees strung with fairy lights. Foodies come for the food. Everyone comes back for the warmth.</p>
+        <a href="#reservations" class="btn btn-primary">Book Your Table</a>
+      </div>
+      <!-- IMAGE: dining-day.webp — Daytime outdoor dining shown as image card -->
+      <div class="about-image reveal">
+        <img src="dining-day.webp" alt="Outdoor garden dining at Arbor Place" loading="lazy" />
+        <div class="about-image-tag">
+          <span>Open Daily</span>
+          <strong>Until 9 PM</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MENU SECTION ===================== -->
+  <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Explore</p>
+      <h2 id="menu-heading" class="section-title">Our Menu</h2>
+      <p class="section-subtitle">From Southeast Asian specialities to timeless classics — there is something for everyone.</p>
+    </div>
+
+    <!-- Menu Category Tabs -->
+    <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" data-category="asian" role="tab" aria-selected="true">Asian Flavours</button>
+      <button class="menu-tab" data-category="mains" role="tab" aria-selected="false">Mains</button>
+      <button class="menu-tab" data-category="breakfast" role="tab" aria-selected="false">Breakfast</button>
+      <button class="menu-tab" data-category="burgers" role="tab" aria-selected="false">Burgers</button>
+      <button class="menu-tab" data-category="platters" role="tab" aria-selected="false">Platters</button>
+      <button class="menu-tab" data-category="bitings" role="tab" aria-selected="false">Bitings</button>
+      <button class="menu-tab" data-category="salads" role="tab" aria-selected="false">Salads</button>
+      <button class="menu-tab" data-category="pasta" role="tab" aria-selected="false">Pasta</button>
+      <button class="menu-tab" data-category="sandwiches" role="tab" aria-selected="false">Sandwiches</button>
+      <button class="menu-tab" data-category="desserts" role="tab" aria-selected="false">Desserts</button>
+      <button class="menu-tab" data-category="cocktails" role="tab" aria-selected="false">Cocktails</button>
+      <button class="menu-tab" data-category="drinks" role="tab" aria-selected="false">Drinks</button>
+      <button class="menu-tab" data-category="kids" role="tab" aria-selected="false">Kids Menu</button>
+    </div>
+
+    <div class="menu-content">
+
+      <!-- ASIAN FLAVOURS -->
+      <div class="menu-category active" data-category="asian" role="tabpanel">
+        <div class="menu-feature-img reveal">
+          <!-- IMAGE: laksa.jpg — Laksa noodles dish -->
+          <img src="laksa.jpg" alt="Arbor Laksa Noodles" loading="lazy" />
+          <div class="menu-feature-label">Signature Asian Specialities</div>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Arbor Laksa Noodles <span class="tag">Chicken/Veg</span></h3><p>Rice noodles in rich spiced coconut milk broth. Contains Nuts</p></div><span class="menu-price">Ksh 1,610</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Arbor Laksa Noodles <span class="tag">Prawn</span></h3><p>Rice noodles in rich spiced coconut milk broth. Contains Nuts</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Arbor Nasi Lemak</h3><p>Fragrant coconut rice with spicy sambal, fried chicken leg, cucumber, peanuts & sunny side egg</p></div><span class="menu-price">Ksh 1,740</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Thai Green Curry <span class="tag">Chicken/Veg</span></h3><p>Spicy green curry served with fragrant steamed rice</p></div><span class="menu-price">Ksh 1,610</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Thai Green Curry <span class="tag">Prawns</span></h3><p>Spicy green curry served with fragrant steamed rice</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pad Thai <span class="tag">Chicken/Beef/Veg</span></h3><p>Stir-fried rice noodles with assorted vegetables, eggs and peanuts</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pad Thai <span class="tag">Prawns</span></h3><p>Stir-fried rice noodles with assorted vegetables, eggs and peanuts</p></div><span class="menu-price">Ksh 1,410</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pho Noodles <span class="tag">Chicken/Beef</span></h3><p>Noodles in aromatic broth made from Vietnamese herbs & spices</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Tomyam Noodle Soup <span class="tag">Seafood</span></h3><p>Hot and sour with fragrant spices and herbs. Chicken option available</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Malaysian Grilled Fish</h3><p>Classic Malay style grilled fish marinated with flavorful spices</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Prawn & Coconut Curry</h3><p>Served as broth with steamed rice</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Red Curry Prawns</h3><p>Served with vegetable spring rolls and fried rice. Also available in chicken</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Nasi Pattaya</h3><p>Stir fried rice wrapped in an omelette</p></div><span class="menu-price">Ksh 1,350</span></div>
+        </div>
+      </div>
+
+      <!-- MAINS -->
+      <div class="menu-category" data-category="mains" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Grilled Lamb Chops</h3><p>Choice of 2 sides: house salad, creamed spinach, grilled veg, chips, wedges, mash, steamed or fried rice</p></div><span class="menu-price">Ksh 2,550</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Surf & Turf</h3><p>Grilled fillet steak with marinated grilled prawns. Choice of 2 sides</p></div><span class="menu-price">Ksh 4,050</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>BBQ Pork Ribs</h3><p>Choice of 2 sides</p></div><span class="menu-price">Ksh 2,550</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pepper Sauce Beef Fillet</h3><p>Grilled fillet steak made to your liking. Choice of 2 sides</p></div><span class="menu-price">Ksh 2,650</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Sho Shos' Pan Fried Red Snapper <span class="tag">Chef's Fav</span></h3><p>Classic pan-fried snapper fillet with lemon butter sauce. Choice of 2 sides</p></div><span class="menu-price">Ksh 2,150</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Sweet Chilli Snapper</h3><p>Red snapper tossed in sweet chilli sauce with fried rice & side salad. Available as sweet chilli tofu. Contains nuts</p></div><span class="menu-price">Ksh 2,150</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>BBQ Pork Chops</h3><p>Choice of 2 sides</p></div><span class="menu-price">Ksh 2,550</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Grilled Chicken Breast</h3><p>Choice of 2 sides</p></div><span class="menu-price">Ksh 2,150</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Grilled T-Bone Steak</h3><p>Choice of 2 sides</p></div><span class="menu-price">Ksh 2,850</span></div>
+        </div>
+      </div>
+
+      <!-- BREAKFAST -->
+      <div class="menu-category" data-category="breakfast" role="tabpanel">
+        <div class="menu-feature-img reveal">
+          <!-- IMAGE: breakfast.webp — Full English Breakfast -->
+          <img src="breakfast.webp" alt="Full English Breakfast at Arbor Place" loading="lazy" />
+          <div class="menu-feature-label">Weekend Brunch Favourites</div>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Full English Breakfast</h3><p>Bacon, sausages, baked beans, mushrooms, grilled tomatoes, homefries, eggs & toast</p></div><span class="menu-price">Ksh 1,950</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Avocado Toast with Smoked Salmon</h3><p>Mashed avocado on artisan bread with smoked salmon, feta cheese and eggs to your liking</p></div><span class="menu-price">Ksh 2,250</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Poached Eggs with Smoked Salmon</h3><p>Poached eggs served with smoked salmon & hollandaise sauce</p></div><span class="menu-price">Ksh 2,250</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Eggs Benedict</h3><p>Ham, poached eggs and hollandaise sauce on toast</p></div><span class="menu-price">Ksh 1,650</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Eggs Florentine</h3><p>Creamed spinach, poached eggs and hollandaise sauce on toast</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Classic Pancakes</h3><p>Served with choice of Maple or Chocolate Syrup</p></div><span class="menu-price">Ksh 1,950</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Potato Pancakes</h3><p>Grated potato and cheese pancakes with bacon, sausages and eggs to your liking</p></div><span class="menu-price">Ksh 1,950</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Breakfast Croissant</h3><p>Freshly baked croissant with sausages, poached eggs, bacon and sauteed home fries</p></div><span class="menu-price">Ksh 1,700</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Vegetarian Breakfast</h3><p>Baked beans, mushrooms, grilled tomatoes, homefries, eggs & toast</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Ham & Cheese Croissant</h3><p>Freshly baked croissant with ham, cheese and mustard base sauce</p></div><span class="menu-price">Ksh 1,350</span></div>
+        </div>
+      </div>
+
+      <!-- BURGERS -->
+      <div class="menu-category" data-category="burgers" role="tabpanel">
+        <div class="menu-feature-img reveal">
+          <!-- IMAGE: waffle-burger.webp — Chicken & Waffle Burger -->
+          <img src="waffle-burger.webp" alt="Chicken & Waffle Burger at Arbor Place" loading="lazy" />
+          <div class="menu-feature-label">Signature Burgers</div>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chicken & Waffle Burger <span class="tag">Signature</span></h3><p>Waffle buns with crispy chicken patty, bacon, cheese and spicy syrup</p></div><span class="menu-price">Ksh 1,850</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Asian Twist Burger <span class="tag">Chicken/Beef</span></h3><p>Lemongrass, ginger & chilli marinated patty with spicy mayo, sautéed onions, Asian slaw. Contains nuts</p></div><span class="menu-price">Ksh 1,850</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Malaysian Ramly Burger</h3><p>Inspired by Malaysian street food — unique sauces, cheese and omelette wrap</p></div><span class="menu-price">Ksh 1,850</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>The Arbor Burger <span class="tag">Chicken/Beef</span></h3><p>Marinated overnight patties with our signature cheesy sauce. Bacon optional</p></div><span class="menu-price">Ksh 1,750</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Naked Halloumi & Pesto Burger</h3><p>Peri peri halloumi in lettuce with pesto, cherry tomatoes, spinach, arugula & grilled veggies</p></div><span class="menu-price">Ksh 1,850</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Halloumi Burger</h3><p>Spiced halloumi patty with concasse, sautéed onions, peppers and mushrooms</p></div><span class="menu-price">Ksh 1,740</span></div>
+        </div>
+      </div>
+
+      <!-- SHARING PLATTERS -->
+      <div class="menu-category" data-category="platters" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Loaded Meat Platter <span class="tag">For 2</span></h3><p>Grilled prawns, calamari rings, satay skewers, arbor wings & grilled beef fillets</p></div><span class="menu-price">Ksh 5,400</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Super Loaded Meat Platter <span class="tag">For 4–5</span></h3><p>Prawns, calamari, BBQ ribs, lamb chops, beef fillets, satay skewers & chicken wings</p></div><span class="menu-price">Ksh 9,400</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mega Biting Platter <span class="tag">For 4</span></h3><p>Spring rolls, samosas, arbor wings, calamari rings and wantons</p></div><span class="menu-price">Ksh 7,265</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mini Biting Platter <span class="tag">For 2</span></h3><p>Arbor chicken wings, calamari rings, spring rolls and wantons</p></div><span class="menu-price">Ksh 4,795</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mini Vegetarian Platter <span class="tag">For 2</span></h3><p>Halloumi skewers, spring rolls, wedges and bruschetta</p></div><span class="menu-price">Ksh 3,950</span></div>
+        </div>
+      </div>
+
+      <!-- BITINGS -->
+      <div class="menu-category" data-category="bitings" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Arbor Signature Chicken Wings</h3><p>Soy sauce, chilli, honey, sesame seeds, shallots and spring onions</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Satay Skewers <span class="tag">Chicken/Beef</span></h3><p>Marinated with lemongrass, galangal & herbs. Served with spicy peanut sauce. Contains nuts</p></div><span class="menu-price">Ksh 1,700</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Grilled Prawns</h3><p>Served shell-on in sambal sauce or lemon butter sauce</p></div><span class="menu-price">Ksh 2,100</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Deep Fried Wantons</h3><p>Filled with prawns & chicken, served with homemade chilli sauce</p></div><span class="menu-price">Ksh 1,550</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Calamari Rings</h3><p>Marinated, breaded and served with spiced garlic aioli</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Spring Rolls <span class="tag">Chicken</span></h3><p>Served with side dip and seasoned gently</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Spring Rolls <span class="tag">Vegetarian</span></h3><p>Crispy pastry filled with mixed vegetables, served with sweet chilli dip</p></div><span class="menu-price">Ksh 1,150</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Smoked Salmon Roulade</h3><p>Smoked salmon rolled in savoury crepe with tomatoes, cream cheese and capers</p></div><span class="menu-price">Ksh 1,850</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Fish Fingers</h3><p>Served with guacamole side dip</p></div><span class="menu-price">Ksh 1,700</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Halloumi Skewers</h3><p>With peppers & zucchini, topped with balsamic reduction</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Tomyam Soup <span class="tag">Veg/Seafood</span></h3><p>Hot and sour flavours with fragrant spices and herbs</p></div><span class="menu-price">From Ksh 850</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Samosa <span class="tag">Chicken/Beef</span></h3><p>Freshly made and served hot</p></div><span class="menu-price">Ksh 1,350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Tofu Bites</h3><p>Deep-fried tofu cubes served with sweet chilli sauce</p></div><span class="menu-price">Ksh 1,200</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Crispy Herb Wedges</h3><p>Served with sauce and seasoned with herbs</p></div><span class="menu-price">Ksh 700</span></div>
+        </div>
+      </div>
+
+      <!-- SALADS -->
+      <div class="menu-category" data-category="salads" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Classic Chicken Caesar Salad</h3><p>Marinated chicken on iceberg with Parmesan, crispy croutons, olives & signature caesar dressing</p></div><span class="menu-price">Ksh 1,750</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Smoked Salmon Carpaccio</h3><p>On a bed of lettuce with capers and mustard & dill dressing</p></div><span class="menu-price">Ksh 1,950</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Grilled Halloumi & Vegetable Salad</h3><p>Grilled halloumi with peppers, zucchini and onions & house dressing</p></div><span class="menu-price">Ksh 1,700</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Spicy Calamari Salad</h3><p>Grilled calamari on lettuce with avocados, onions, peppers & cherry tomatoes and homemade vinaigrette</p></div><span class="menu-price">Ksh 1,750</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Prawn, Mango & Avocado Salad</h3><p>Summer on a plate — served with spicy chilli lime dressing and vermicelli</p></div><span class="menu-price">Ksh 1,950</span></div>
+        </div>
+      </div>
+
+      <!-- PASTA -->
+      <div class="menu-category" data-category="pasta" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pasta Arrabiata</h3><p>Spicy sauce with garlic, tomatoes, and dried red chilli peppers cooked in olive oil</p></div><span class="menu-price">Ksh 1,610</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chicken, Bacon & Mushroom Pasta</h3><p>May be served with eggs</p></div><span class="menu-price">Ksh 1,740</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mushroom & Pesto Pasta</h3><p>Served with sauce and side dip</p></div><span class="menu-price">Ksh 1,610</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Spicy Smoked Salmon Pasta</h3><p>Cooked with bird eye chilli and curry leaf for extra flavour</p></div><span class="menu-price">Ksh 1,870</span></div>
+        </div>
+      </div>
+
+      <!-- SANDWICHES -->
+      <div class="menu-category" data-category="sandwiches" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Grilled Chicken Pesto</h3><p>With sundried tomatoes, grilled peppers, mozzarella and pesto</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Beef Teriyaki</h3><p>Beef stir fry with peppers, onions, teriyaki sauce, mozzarella and Japanese mayo</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Cheesy Tuna Melt</h3><p>Shredded tuna with onions, pickled capers and mozzarella</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Sambal Chicken</h3><p>Grilled chicken marinated with sambal sauce, cucumbers and mozzarella</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Avocado & Egg</h3><p>Mashed avocado & egg with mustard, chives, peppers, and chilli flakes</p></div><span class="menu-price">Ksh 1,610</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Halloumi & Eggplant</h3><p>Grilled halloumi with mozzarella, sundried tomatoes and pickled eggplant</p></div><span class="menu-price">Ksh 1,870</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Wraps <span class="tag">Chicken/Beef/Halloumi</span></h3><p>Made with tzatziki sauce, spicy aioli, salsa, gherkins, lettuce, feta & olives</p></div><span class="menu-price">Ksh 1,450</span></div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-category" data-category="desserts" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>The Arbor Cassatta</h3><p>Layered with raspberry sorbet, rum-soaked glazed fruits and vanilla ice cream</p></div><span class="menu-price">Ksh 960</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Baked Cheesecake with Strawberry Coulis</h3><p>Light and creamy cheesecake topped with sweet strawberry sauce</p></div><span class="menu-price">Ksh 1,025</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Apple Crumble with Vanilla Ice Cream</h3><p>Well balanced and perfectly cooked with a crunchy crumb</p></div><span class="menu-price">Ksh 1,025</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Deep Fried Ice Cream</h3><p>Rolled ice cream with a deconstructed apple pie</p></div><span class="menu-price">Ksh 1,025</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Nutty Nutella Tart</h3><p>Buttery tart filled with rich Nutella and topped with crunchy roasted nuts</p></div><span class="menu-price">Ksh 1,090</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chocolate & Zucchini Cake</h3><p>Frosted with chocolate frosting or cream cheese icing</p></div><span class="menu-price">Ksh 960</span></div>
+        </div>
+      </div>
+
+      <!-- COCKTAILS -->
+      <div class="menu-category" data-category="cocktails" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Lemongrass Margarita <span class="tag">Signature</span></h3><p>Naturally sweetened with agave, flavored with ginger, lemongrass, cilantro or basil</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Arbor Highball <span class="tag">Signature</span></h3><p>Refreshing whiskey cocktail with soda and citrus twist, served tall over ice</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Espresso Martini</h3><p>Bold cocktail with vodka, espresso, and coffee liqueur, shaken and served chilled</p></div><span class="menu-price">Ksh 900</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chilli Mango Martini</h3><p>Made with Alphonso mango, Persian limes, mint and cane sugar</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mojito</h3><p>Served best ice chilled</p></div><span class="menu-price">Ksh 750</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Strawberry Daiquiri</h3><p>Blended until smooth and served ice cold</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Long Island Iced Tea</h3><p>Vodka, rum, gin, tequila, triple sec, lemon juice and cola</p></div><span class="menu-price">Ksh 900</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pimms</h3><p>Classic British cocktail with Pimm's, lemonade, and fresh fruits over ice</p></div><span class="menu-price">Ksh 700</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Sangria <span class="tag">Red/White</span></h3><p>Fruity Spanish punch with wine, fresh fruits and a splash of soda</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mimosa</h3><p>Orange juice and Champagne</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Old Fashioned</h3><p>Bourbon, bitters and orange</p></div><span class="menu-price">Ksh 900</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pina Colada</h3><p>Light rum, coconut cream and pineapple juice</p></div><span class="menu-price">Ksh 650</span></div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-category" data-category="drinks" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Dawa</h3><p>Kenyan hot drink with honey, lemon, and ginger — soothing and healing</p></div><span class="menu-price">Ksh 400</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Masala Tea</h3><p>Served hot with tea or pain au chocolat</p></div><span class="menu-price">Ksh 300</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chai Latte</h3><p>Served with scones or bread</p></div><span class="menu-price">Ksh 350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Cappuccino</h3><p>Served with scones or bread</p></div><span class="menu-price">Ksh 350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Latte</h3><p>Milk marked with an espresso</p></div><span class="menu-price">Ksh 350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mocha</h3><p>Good quality arabica coffee bean</p></div><span class="menu-price">Ksh 350</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Babycino</h3><p>Frothed milk served warm in an espresso cup, perfect for kids</p></div><span class="menu-price">Ksh 200</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Mint Lemonade</h3><p>Lemon juice, sugar, water, mint and ice cubes</p></div><span class="menu-price">Ksh 600</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Strawberry Lemonade</h3><p>Fresh strawberries with water, agave and lemon juice</p></div><span class="menu-price">Ksh 600</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chilli Mango Juice</h3><p>Mango pulp with lemon juice and Indian spices</p></div><span class="menu-price">Ksh 450</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chocolate Milkshake</h3><p>Made with milk and chocolate syrup</p></div><span class="menu-price">Ksh 800</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Pina Colada Smoothie</h3><p>Pineapple, coconut milk and honey</p></div><span class="menu-price">Ksh 750</span></div>
+        </div>
+      </div>
+
+      <!-- KIDS MENU -->
+      <div class="menu-category" data-category="kids" role="tabpanel">
+        <div class="menu-grid">
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Sausage & Chips</h3><p>Served with vegetable salad dressing and sauce</p></div><span class="menu-price">Ksh 960</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chicken with Mayo Wrap</h3><p>Cut-up chicken with garlic-herb mayonnaise and Parmesan</p></div><span class="menu-price">Ksh 960</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Fish Fingers & Chips</h3><p>Served with side dip and sauce</p></div><span class="menu-price">Ksh 960</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Spaghetti Bolognese</h3><p>Served with vegetable salad dressing and sauce</p></div><span class="menu-price">Ksh 960</span></div>
+          <div class="menu-item reveal"><div class="menu-item-info"><h3>Chicken Nuggets & Chips</h3><p>Served with vegetable salad dressing and sauce</p></div><span class="menu-price">Ksh 960</span></div>
+        </div>
+      </div>
+
+    </div><!-- end menu-content -->
+
+    <div class="menu-order-cta reveal">
+      <p>Prefer to order from home?</p>
+      <a href="#" class="btn btn-primary" id="glovo-btn" aria-label="Order online via Glovo">🛵 Order via Glovo</a>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY SECTION ===================== -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">The Experience</p>
+      <h2 id="gallery-heading" class="section-title">A Feast for the Eyes</h2>
+      <p class="section-subtitle">Step inside Arbor Place — every corner tells a story.</p>
+    </div>
+    <div class="gallery-grid">
+      <!-- IMAGE: hero.jpg — Garden path -->
+      <div class="gallery-item gallery-large reveal" tabindex="0" role="img" aria-label="Lush garden path at Arbor Place">
+        <img src="hero.jpg" alt="Lush garden path leading into Arbor Place" loading="lazy" />
+        <div class="gallery-overlay"><span>Garden Path</span></div>
+      </div>
+      <!-- IMAGE: about-night.jpg — Nighttime magic -->
+      <div class="gallery-item reveal" tabindex="0" role="img" aria-label="Arbor Place at night with fairy lights">
+        <img src="about-night.jpg" alt="Arbor Place garden lit up with fairy lights at night" loading="lazy" />
+        <div class="gallery-overlay"><span>Evening Magic</span></div>
+      </div>
+      <!-- IMAGE: dining-day.webp — Daytime dining -->
+      <div class="gallery-item reveal" tabindex="0" role="img" aria-label="Outdoor dining area at Arbor Place">
+        <img src="dining-day.webp" alt="Outdoor dining tables under a pergola at Arbor Place" loading="lazy" />
+        <div class="gallery-overlay"><span>Outdoor Dining</span></div>
+      </div>
+      <!-- IMAGE: garden-seating.jpg — Hanging baskets -->
+      <div class="gallery-item reveal" tabindex="0" role="img" aria-label="Garden seating with hanging baskets">
+        <img src="garden-seating.jpg" alt="Garden seating area with hanging plant baskets" loading="lazy" />
+        <div class="gallery-overlay"><span>Garden Seating</span></div>
+      </div>
+      <!-- IMAGE: tomyam.jpg — Tomyam noodles -->
+      <div class="gallery-item reveal" tabindex="0" role="img" aria-label="Tomyam seafood noodles dish">
+        <img src="tomyam.jpg" alt="Tomyam seafood noodles with spring rolls at Arbor Place" loading="lazy" />
+        <div class="gallery-overlay"><span>Asian Flavours</span></div>
+      </div>
+      <!-- IMAGE: burger.jpg — Burger & chips -->
+      <div class="gallery-item reveal" tabindex="0" role="img" aria-label="Signature burger and chips">
+        <img src="burger.jpg" alt="Signature Arbor burger with chips and salad" loading="lazy" />
+        <div class="gallery-overlay"><span>Signature Burgers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="testimonials-bg" style="background-image: url('dining-day.webp');"></div>
+    <div class="testimonials-overlay"></div>
+    <div class="section-header reveal">
+      <p class="section-eyebrow">What Guests Say</p>
+      <h2 id="testimonials-heading" class="section-title">Loved by Nairobi</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>"Really great brunch and weekend space. I've eaten here a few times, and even worked with the team who are incredibly supportive, kind and pleasant for events."</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">Y</div>
+          <div>
+            <strong>Yasmine</strong>
+            <span>Local Guide · Google Reviews</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>"A fantastic spot if you're dining with kids! They have everything: slides, swings, slime to play with and bunnies to feed! My little ones had an absolute blast and didn't want to leave."</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">V</div>
+          <div>
+            <strong>Vivian Liao</strong>
+            <span>Local Guide · Google Reviews</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>"This is what I would consider a true hidden gem. Great location, a wide variety of food and drinks and the staff is just amazing! Great service overall."</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">A</div>
+          <div>
+            <strong>Andy Kaihuri</strong>
+            <span>Local Guide · Google Reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-cta reveal">
+      <a href="https://www.google.com/maps/place/Arbor+Place" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">Read All Reviews on Google</a>
+    </div>
+  </section>
+
+  <!-- ===================== RESERVATIONS SECTION ===================== -->
+  <section class="reservations" id="reservations" aria-labelledby="reservations-heading">
+    <div class="reservations-container">
+      <div class="reservations-info reveal">
+        <p class="section-eyebrow">Book a Table</p>
+        <h2 id="reservations-heading" class="section-title">Reserve Your<br /><em>Perfect Moment</em></h2>
+        <p>Whether it's a romantic dinner, a family brunch, or a gathering with friends — we'd love to have you. Fill in the form and we'll confirm your reservation shortly.</p>
+        <div class="reservation-details">
+          <div class="res-detail">
+            <span class="res-icon" aria-hidden="true">🕐</span>
+            <div>
+              <strong>Opening Hours</strong>
+              <span>Open Daily · Until 9 PM</span>
+            </div>
+          </div>
+          <div class="res-detail">
+            <span class="res-icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>Location</strong>
+              <span>Aromatics Spa, 101 Manyani E Rd, Nairobi</span>
+            </div>
+          </div>
+          <div class="res-detail">
+            <span class="res-icon" aria-hidden="true">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:0729400291">0729 400291</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reservations-form reveal">
+        <form id="reservationForm" novalidate aria-label="Table reservation form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">Full Name *</label>
+              <input type="text" id="res-name" name="name" placeholder="Your name" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Phone Number *</label>
+              <input type="tel" id="res-phone" name="phone" placeholder="+254 7XX XXX XXX" required aria-required="true" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Date *</label>
+              <input type="date" id="res-date" name="date" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="res-time">Time *</label>
+              <input type="time" id="res-time" name="time" required aria-required="true" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-guests">Number of Guests *</label>
+              <select id="res-guests" name="guests" required aria-required="true">
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7+">7+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-occasion">Occasion</label>
+              <select id="res-occasion" name="occasion">
+                <option value="">Select occasion</option>
+                <option value="casual">Casual Dining</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="business">Business Lunch/Dinner</option>
+                <option value="family">Family Gathering</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="res-notes">Special Requests</label>
+            <textarea id="res-notes" name="notes" rows="3" placeholder="Dietary requirements, accessibility needs, special arrangements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite" style="display:none;">
+            ✅ Thank you! Your reservation request has been received. We'll confirm shortly via phone or WhatsApp.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ SECTION ===================== -->
+  <section class="faq" id="faq" aria-labelledby="faq-heading">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Got Questions?</p>
+      <h2 id="faq-heading" class="section-title">Frequently Asked<br /><em>Questions</em></h2>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Do you take reservations?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Yes! We warmly encourage reservations, especially for weekends and special occasions. You can use our reservation form above, call us on <a href="tel:0729400291">0729 400291</a>, or reach us via WhatsApp. Walk-ins are also welcome based on availability.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Is there parking available?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Yes, parking is available at Arbor Place. We are located at Aromatics Spa, 101 Manyani East Road, Nairobi. Please contact us for specific parking guidance.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Do you have a kids' play area?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Absolutely! We have an amazing kids' play area featuring slides, swings, a drum to beat, slime activities, and even bunnies to feed. It's a stress-free dining experience where the little ones can have the time of their lives while you enjoy your meal.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Do you cater for dietary requirements?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Yes! Our menu has extensive vegan, vegetarian, and gluten-aware options. Many of our Asian dishes can be adapted. Please let us know your dietary needs when booking or ordering and our team will be happy to accommodate you.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Do you host private events?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Yes! Arbor Place is a wonderful venue for birthdays, anniversaries, corporate events, and private gatherings. Our lush garden setting makes every occasion feel special. Contact us directly on 0729 400291 to discuss your event needs and availability.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          What are your opening hours?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>We are open daily and close at 9 PM. We serve breakfast, brunch, lunch, and dinner throughout the day. Visit us any day of the week for a wonderful dining experience!</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Do you offer takeaway or delivery?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>Yes! You can order your favourite Arbor Place dishes online through Glovo for delivery to your door. Simply click the "Order via Glovo" button on our website or search for Arbor Place on the Glovo app.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Is there a dress code?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <p>We have a relaxed, smart casual dress code that fits our garden bistro vibe. Come as you are — comfortable yet presentable. We want you to feel at home in our garden setting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Find Us</p>
+      <h2 id="contact-heading" class="section-title">Come Visit Us</h2>
+      <p class="section-subtitle">We're tucked away in a lush corner of Nairobi — well worth finding.</p>
+    </div>
+    <div class="contact-container">
+      <div class="contact-info reveal">
+        <div class="contact-card">
+          <h3>Contact Details</h3>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>Aromatics Spa, 101 Manyani East Road, Nairobi</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:0729400291">0729 400291</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">🕐</span>
+            <div>
+              <strong>Opening Hours</strong>
+              <p>Open Daily · Until 9 PM</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/thearborltd" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow Arbor Place on Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Instagram
+            </a>
+            <a href="https://www.facebook.com/TheArbor" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow Arbor Place on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Google Maps Embed -->
+      <div class="contact-map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8154!2d36.7731309!3d-1.2607254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1a18ddc67bf3%3A0x123188db195cf7e1!2sArbor%20Place!5e0!3m2!1sen!2ske!4v1"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Arbor Place location on Google Maps"
+          aria-label="Map showing Arbor Place location at 101 Manyani East Road, Nairobi">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="The Arbor logo" class="footer-logo" />
+        <p class="footer-tagline">Where Southeast Asia meets<br />comforting classics.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/thearborltd" target="_blank" rel="noopener noreferrer" aria-label="Arbor Place on Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/TheArbor" target="_blank" rel="noopener noreferrer" aria-label="Arbor Place on Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservations">Reservations</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Visit Us</h4>
+        <p>Aromatics Spa, 101 Manyani East Road<br />Nairobi, Kenya</p>
+        <a href="tel:0729400291">0729 400291</a>
+        <p class="footer-hours">Open Daily · Until 9 PM</p>
+        <a href="#" class="btn btn-primary btn-sm" id="glovo-footer-btn">🛵 Order via Glovo</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Arbor Place. All rights reserved. · Nairobi, Kenya</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
