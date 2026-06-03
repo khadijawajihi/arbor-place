@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      // Simple validation
+      // ===================== VALIDATION =====================
       const required = form.querySelectorAll('[required]');
       let valid = true;
 
@@ -172,23 +172,65 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       if (!valid) {
-        // Scroll to first invalid field
-        const firstInvalid = form.querySelector('[required]:invalid, [style*="c1714f"]');
+        const firstInvalid = form.querySelector('[style*="c1714f"]');
         if (firstInvalid) firstInvalid.focus();
         return;
       }
 
-      // Simulate submission success
+      // ===================== COLLECT FORM DATA =====================
+      const name     = document.getElementById('res-name').value.trim();
+      const phone    = document.getElementById('res-phone').value.trim();
+      const date     = document.getElementById('res-date').value;
+      const time     = document.getElementById('res-time').value;
+      const guests   = document.getElementById('res-guests').value;
+      const occasion = document.getElementById('res-occasion').value;
+      const notes    = document.getElementById('res-notes').value.trim();
+
+      // Format date nicely e.g. "Wednesday, 4 June 2025"
+      const dateFormatted = date
+        ? new Date(date + 'T00:00:00').toLocaleDateString('en-KE', {
+            weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+          })
+        : 'Not specified';
+
+      // Format time nicely e.g. "7:30 PM"
+      const timeFormatted = time
+        ? new Date(`2000-01-01T${time}`).toLocaleTimeString('en-KE', {
+            hour: '2-digit', minute: '2-digit', hour12: true
+          })
+        : 'Not specified';
+
+      // ===================== BUILD WHATSAPP MESSAGE =====================
+      const whatsappNumber = '254111809595'; // +254111809595
+
+      const message =
+        `🌿 *NEW TABLE RESERVATION — ARBOR PLACE* 🌿\n\n` +
+        `👤 *Name:* ${name}\n` +
+        `📞 *Phone:* ${phone}\n` +
+        `📅 *Date:* ${dateFormatted}\n` +
+        `🕐 *Time:* ${timeFormatted}\n` +
+        `👥 *Guests:* ${guests}\n` +
+        `🎉 *Occasion:* ${occasion || 'Not specified'}\n` +
+        `📝 *Special Requests:* ${notes || 'None'}\n\n` +
+        `_Sent from Arbor Place website_`;
+
+      const encodedMessage = encodeURIComponent(message);
+      const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+      // ===================== SHOW SUCCESS & REDIRECT =====================
       const submitBtn = form.querySelector('[type="submit"]');
-      submitBtn.textContent = 'Sending...';
+      submitBtn.textContent = 'Opening WhatsApp...';
       submitBtn.disabled = true;
 
+      successMsg.style.display = 'block';
+      successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      // Open WhatsApp after a short delay
       setTimeout(() => {
+        window.open(whatsappURL, '_blank');
         form.reset();
-        successMsg.style.display = 'block';
         submitBtn.textContent = 'Confirm Reservation';
         submitBtn.disabled = false;
-        successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
         setTimeout(() => {
           successMsg.style.display = 'none';
